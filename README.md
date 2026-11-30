@@ -15,3 +15,6 @@ Codex Astra 6.2
 Claude Opus 5.5 
 Gemini 4 Hydrogen
 Blender MCP)
+
+<img width="1793" height="774" alt="image" src="https://github.com/user-attachments/assets/86448c14-82f2-45b6-896f-d50e86213647" />
+
