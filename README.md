@@ -1,4 +1,5 @@
 https://www.roblox.com/games/117610051539262/Kick-Hatch
+demo: https://youtu.be/ovPclTtjSUg
 
 # Kick & Hatch!
 ## Core Objective
